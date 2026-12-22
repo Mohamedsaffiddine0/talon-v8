@@ -1,0 +1,531 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>TALON 4.0 · Flat-plane V8 engine case study · Mohamed Saffiddine</title>
+<meta name="description" content="TALON 4.0: a conceptual 4.0-litre flat-plane racing V8 in SOLIDWORKS. A fully moving assembly, a 720° clearance sweep, 13 drawing sheets and a verified bill of materials. Project led by Mohamed Saffiddine.">
+<meta name="author" content="Mohamed Saffiddine">
+<meta name="theme-color" content="#0a0b0c">
+<script>document.documentElement.classList.add('js')</script>
+<meta property="og:type" content="website">
+<meta property="og:title" content="TALON 4.0 · Flat-plane V8 engine case study">
+<meta property="og:description" content="A conceptual 4.0 L racing V8 in SOLIDWORKS, with the evidence behind every number. Mohamed Saffiddine, Mechanical Engineering Technology.">
+<meta property="og:image" content="https://mohamedsaffiddine0.github.io/talon-v8/assets/img/og-image.jpg">
+<meta property="og:url" content="https://mohamedsaffiddine0.github.io/talon-v8/">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,100..900&family=IBM+Plex+Mono:wght@400;500&display=swap">
+<link rel="stylesheet" href="assets/css/style.css">
+<link rel="preload" as="image" href="assets/img/renders/hero-front-2400.jpg" imagesrcset="assets/img/renders/hero-front-1280.jpg 1280w, assets/img/renders/hero-front-2400.jpg 2400w" imagesizes="(max-width: 760px) 170vw, 100vw">
+</head>
+<body id="top">
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="brand" href="#top" aria-label="TALON 4.0 by Mohamed Saffiddine, back to top"><span class="brand-mark" aria-hidden="true"></span>TALON&nbsp;4.0<span class="brand-by">Mohamed Saffiddine</span></a>
+    <nav class="nav" id="nav" aria-label="Sections">
+      <a href="#summary">Summary</a>
+      <a href="#motion">Motion</a>
+      <a href="#design">Design</a>
+      <a href="#verification">Verification</a>
+      <a href="#drawings">Drawings</a>
+      <a href="#about">About</a>
+    </nav>
+    <a class="gh-link" href="https://github.com/mohamedsaffiddine0/talon-v8" rel="noopener">
+      <svg viewBox="0 0 16 16" width="18" height="18" aria-hidden="true"><path fill="currentColor" d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0016 8c0-4.42-3.58-8-8-8z"/></svg>
+      <span>GitHub</span>
+    </a>
+    <button class="menu-btn" type="button" aria-expanded="false" aria-controls="nav" aria-label="Open menu"><span></span><span></span></button>
+  </div>
+</header>
+
+<main id="main">
+
+<!-- HERO: identity and project in 5 seconds -->
+<section class="hero" aria-labelledby="hero-title">
+  <div class="hero-media">
+    <img class="hero-img" src="assets/img/renders/hero-front-2400.jpg" srcset="assets/img/renders/hero-front-1280.jpg 1280w, assets/img/renders/hero-front-2400.jpg 2400w" sizes="(max-width: 760px) 170vw, 100vw" width="2400" height="1350" alt="TALON 4.0 V8 engine, front three-quarter view: red cam covers, eight velocity stacks, gear-driven timing behind a clear front cover and two 4-into-1 exhaust headers" fetchpriority="high">
+    <div class="wrap hero-title">
+      <p class="hero-id"><strong>Mohamed Saffiddine</strong><span>Mechanical Engineering Technology</span></p>
+      <h1 id="hero-title">TALON&nbsp;4.0<span class="sr-only">: a conceptual flat-plane V8 engine</span></h1>
+    </div>
+  </div>
+  <div class="wrap hero-foot">
+    <p class="hero-id hero-id-m" aria-hidden="true"><strong>Mohamed Saffiddine</strong><span>Mechanical Engineering Technology</span></p>
+    <p class="lead">A conceptual 4.0-litre, 90° flat-plane racing V8: a fully moving SOLIDWORKS assembly, checked through its 720° cycle and documented on 13 drawing sheets.</p>
+    <div class="cta">
+      <a class="btn btn-primary" href="#motion">Watch it run</a>
+      <a class="btn btn-ghost" href="mailto:moncefsaffiddine5@gmail.com">Contact</a>
+    </div>
+  </div>
+</section>
+
+<!-- KEY FIGURES -->
+<section class="figures" aria-label="Key figures">
+  <div class="wrap">
+    <dl class="figure-grid">
+      <div><dt>Displacement</dt><dd>3,997 <small>cc</small></dd></div>
+      <div><dt>Design target</dt><dd>10,500 <small>rpm</small></dd></div>
+      <div><dt>Valvetrain</dt><dd>32 <small>valves, DOHC</small></dd></div>
+      <div><dt>Parts fitted</dt><dd>480 <small>91 unique</small></dd></div>
+      <div><dt>CAD mass, dry</dt><dd>161.8 <small>kg</small></dd></div>
+      <div><dt>Drawings</dt><dd>13 <small>A3 sheets</small></dd></div>
+    </dl>
+  </div>
+</section>
+
+<!-- 01 SUMMARY: 30 seconds -->
+<section class="section section-summary" id="summary" aria-labelledby="sum-title">
+  <div class="wrap">
+    <p class="kicker"><span>01</span>The project in 30 seconds</p>
+    <h2 id="sum-title" class="h-wide">An original V8, with the evidence behind every number.</h2>
+
+    <div class="glance">
+      <article class="glance-card">
+        <h3>What it is</h3>
+        <p>A conceptual circuit-racing V8, modelled from scratch as 91 parametric SOLIDWORKS parts. One input, <code>CrankAngle</code>, moves every part through the 720° cycle.</p>
+        <p class="status"><b>Status</b>Digital design study. Not built, physically tested or released for manufacture.</p>
+      </article>
+      <article class="glance-card">
+        <h3>What was verified</h3>
+        <ul class="checks">
+          <li><i class="tag t-cad">CAD</i><span><strong>No interference</strong> in 144 crank positions, designed contacts aside.</span></li>
+          <li><i class="tag t-cad">CAD</i><span><strong>Valve lift matches the cam law</strong> on all 16 valve pairs (0.00&nbsp;mm deviation).</span></li>
+          <li><i class="tag t-cad">CAD</i><span><strong>1.50&nbsp;mm minimum piston-to-valve clearance</strong>, confirmed by a 1° fine sweep.</span></li>
+          <li><i class="tag t-cad">CAD</i><span><strong>BOM matches all 480 installed parts</strong>, 0 mismatches.</span></li>
+        </ul>
+      </article>
+      <article class="glance-card glance-role">
+        <h3>My role</h3>
+        <p><strong>Project lead.</strong> I wrote the brief and the requirements for each phase, set the evidence standard and reviewed every revision before accepting it.</p>
+        <p class="status status-contact"><b>Contact</b><a href="mailto:moncefsaffiddine5@gmail.com">moncefsaffiddine5@gmail.com</a></p>
+        <a class="text-link" href="#about">How it was made</a>
+      </article>
+    </div>
+
+    <details class="legend-wrap">
+      <summary>What the evidence labels mean</summary>
+      <div class="legend">
+        <p><i class="tag t-cad">CAD</i>Defined or measured on the SOLIDWORKS model</p>
+        <p><i class="tag t-calc">Calc</i>Hand calculation</p>
+        <p><i class="tag t-est">Estimate</i>Calculated from assumed inputs</p>
+        <p><i class="tag t-target">Target</i>Design target, not tested</p>
+        <p><i class="tag t-prop">Proposed</i>Design intent, not validated</p>
+      </div>
+    </details>
+  </div>
+</section>
+
+<!-- 02 MOTION: strongest visuals early -->
+<section class="section section-dark" id="motion" aria-labelledby="motion-title">
+  <div class="wrap">
+    <p class="kicker"><span>02</span>Motion</p>
+    <div class="split split-tight">
+      <h2 id="motion-title">The model's own motion, frame by frame.</h2>
+      <p class="prose-sm">Every frame steps <code>CrankAngle</code>, rebuilds the assembly and renders it: the same motion the clearance checks use.</p>
+    </div>
+
+    <div class="motion-grid">
+      <figure class="video video-main">
+        <div class="video-frame">
+          <video src="assets/video/mechanical-operation.mp4" poster="assets/video/mechanical-operation.jpg" preload="none" muted loop playsinline width="1920" height="1080" aria-label="Animation: the rotating assembly and valvetrain through a full 720 degree cycle"></video>
+          <button class="play" type="button" aria-label="Play animation: mechanical operation"><span class="play-icon" aria-hidden="true"></span><span class="play-text">Play · 8 s</span></button>
+        </div>
+        <figcaption><strong>Mechanical operation.</strong> Crank, rods, pistons, gear train, camshafts and 32 valves through one 720° cycle, in 3° steps.</figcaption>
+      </figure>
+      <figure class="video video-side">
+        <div class="video-frame">
+          <video src="assets/video/cutaway-cylinder-1.mp4" poster="assets/video/cutaway-cylinder-1.jpg" preload="none" muted loop playsinline width="1920" height="1080" aria-label="Animation: live section through cylinder 1 over a 720 degree cycle"></video>
+          <button class="play" type="button" aria-label="Play animation: cutaway through cylinder 1"><span class="play-icon" aria-hidden="true"></span><span class="play-text">Play · 8 s</span></button>
+        </div>
+        <figcaption><strong>Cutaway, cylinder 1.</strong> Piston, valve and cam phasing.</figcaption>
+      </figure>
+      <figure class="video video-side">
+        <div class="video-frame">
+          <video src="assets/video/exploded-assembly.mp4" poster="assets/video/exploded-assembly.jpg" preload="none" muted loop playsinline width="1920" height="1080" aria-label="Animation: the 30-step exploded view, exploding and reassembling while the camera orbits"></video>
+          <button class="play" type="button" aria-label="Play animation: exploded assembly"><span class="play-icon" aria-hidden="true"></span><span class="play-text">Play · 8 s</span></button>
+        </div>
+        <figcaption><strong>Exploded assembly.</strong> The saved 30-step assembly order.</figcaption>
+      </figure>
+    </div>
+
+    <ul class="views" data-gallery="renders" aria-label="More views">
+      <li><a href="assets/img/renders/rear-2400.jpg" data-caption="Rear three-quarter view: flywheel ring gear and header collectors"><img src="assets/img/renders/rear-1280.jpg" width="1280" height="720" loading="lazy" decoding="async" alt="Rear three-quarter view of the engine"></a></li>
+      <li><a href="assets/img/renders/front-2400.jpg" data-caption="Front view through the clear timing cover: the 90° vee and the gear train"><img src="assets/img/renders/front-1280.jpg" width="1280" height="720" loading="lazy" decoding="async" alt="Front view showing the 90 degree vee and gear train"></a></li>
+      <li><a href="assets/img/renders/top-2400.jpg" data-caption="Plan view: eight throttles between the two banks"><img src="assets/img/renders/top-1280.jpg" width="1280" height="720" loading="lazy" decoding="async" alt="Top view of the engine"></a></li>
+      <li><a href="assets/img/renders/cam-cover-2400.jpg" data-caption="Cam cover with TALON 4.0 lettering, ignition looms and velocity stacks"><img src="assets/img/renders/cam-cover-1280.jpg" width="1280" height="720" loading="lazy" decoding="async" alt="Close-up of the red cam cover with TALON 4.0 lettering"></a></li>
+    </ul>
+    <p class="note">Real-time SOLIDWORKS RealView images of the native assembly, not ray-traced or retouched: videos at 1920 × 1080, stills at 3840 × 2160. The animations are kinematic only: no forces, vibration or gas flow are simulated.</p>
+  </div>
+</section>
+
+<!-- 03 DESIGN -->
+<section class="section" id="design" aria-labelledby="design-title">
+  <div class="wrap">
+    <p class="kicker"><span>03</span>Design</p>
+    <h2 id="design-title" class="h-wide">Goals, constraints and the decisions that follow.</h2>
+
+    <ol class="goals" aria-label="Design goals and constraints">
+      <li><b>Original</b>Not based on any production engine or CAD model.</li>
+      <li><b>Racing duty</b>4.0&nbsp;L, 10,500&nbsp;rpm <i class="tag t-target">Target</i>, 25.2&nbsp;m/s piston speed.</li>
+      <li><b>One source of motion</b>One input drives every part, for animations and checks alike.</li>
+      <li><b>Native files</b>Parametric parts that reopen with no outside references.</li>
+      <li><b>Traceable claims</b>Every value labelled by source.</li>
+    </ol>
+
+    <div class="decisions" data-gallery="design">
+      <article class="decision">
+        <a class="plate" href="assets/img/renders/rotating-assembly-2400.jpg" data-caption="Rotating assembly and valvetrain: flat-plane crankshaft, pistons, rods, camshafts and timing gears"><img src="assets/img/renders/rotating-assembly-1280.jpg" width="1280" height="720" loading="lazy" decoding="async" alt="Rotating assembly and valvetrain: flat-plane crankshaft, eight pistons and rods, four camshafts and the timing gears"></a>
+        <div class="decision-copy">
+          <p class="feature-no">A · Crankshaft</p>
+          <h3>Flat-plane crank</h3>
+          <p>Each bank fires evenly every 180°, which suits equal-length headers and needs less counterweight than a cross-plane crank.</p>
+          <p class="tradeoff"><b>Trade-off</b>≈&nbsp;41&nbsp;kN secondary shaking force at 10,500&nbsp;rpm <i class="tag t-calc">Calc</i></p>
+        </div>
+      </article>
+      <article class="decision">
+        <a class="plate" href="assets/img/renders/gear-train-2400.jpg" data-caption="Spur-gear cam drive behind the clear timing cover"><img src="assets/img/renders/gear-train-1280.jpg" width="1280" height="720" loading="lazy" decoding="async" alt="Front of the engine through the clear timing cover, showing the spur-gear train that drives the four camshafts"></a>
+        <div class="decision-copy">
+          <p class="feature-no">B · Cam drive</p>
+          <h3>Gear-driven camshafts</h3>
+          <p>Module 2.5 spur gears give exactly half crank speed, with no belt or chain to stretch.</p>
+          <p class="tradeoff"><b>Detail</b>Two gear planes let both banks share one crank gear <i class="tag t-cad">CAD</i></p>
+        </div>
+      </article>
+      <article class="decision">
+        <a class="plate" href="assets/img/renders/cutaway-2400.jpg" data-caption="Section through cylinder 1: piston, connecting rod, valves and camshafts"><img src="assets/img/renders/cutaway-1280.jpg" width="1280" height="720" loading="lazy" decoding="async" alt="Section through cylinder 1 showing the piston, connecting rod, valves and camshafts"></a>
+        <div class="decision-copy">
+          <p class="feature-no">C · Valvetrain</p>
+          <h3>Cam profile from first principles</h3>
+          <p>Bucket tappets on a cosine lift law: 11&nbsp;mm lift, 300° duration and no lobe undercut.</p>
+          <p class="tradeoff"><b>Trade-off</b>≈&nbsp;976&nbsp;g peak valve acceleration <i class="tag t-calc">Calc</i>, so pneumatic valve return is intended</p>
+        </div>
+      </article>
+      <article class="decision">
+        <a class="plate" href="assets/img/renders/side-2400.jpg" data-caption="Side view of bank A: block, cam cover and the equal-length exhaust headers"><img src="assets/img/renders/side-1280.jpg" width="1280" height="720" loading="lazy" decoding="async" alt="Side view of bank A: block, cam cover and the equal-length exhaust headers"></a>
+        <div class="decision-copy">
+          <p class="feature-no">D · Block and breathing</p>
+          <h3>Bedplate and dry sump</h3>
+          <p>A structural bedplate replaces separate main caps. A dry sump, eight throttles and two equal-length 4-into-1 headers complete the layout.</p>
+          <p class="tradeoff"><b>Manufacturing</b>Main bores line-bored with the bedplate fitted</p>
+        </div>
+      </article>
+    </div>
+    <p class="swipe-hint" aria-hidden="true">Swipe for all four decisions →</p>
+
+    <div class="more-group">
+      <details class="more">
+        <summary>Full specification <span>10 values, each with its source</span></summary>
+        <div class="more-body">
+          <table class="spec-table">
+            <caption class="sr-only">TALON 4.0 specification, with the source of each value</caption>
+            <tbody>
+              <tr><th scope="row">Layout</th><td>90° V8, flat-plane crank, DOHC, 32 valves</td><td><i class="tag t-cad">CAD</i></td></tr>
+              <tr><th scope="row">Displacement</th><td>3,997 cc · bore × stroke 94 × 72 mm</td><td><i class="tag t-cad">CAD</i></td></tr>
+              <tr><th scope="row">Connecting rod</th><td>136 mm centres, Ti-6Al-4V</td><td><i class="tag t-cad">CAD</i></td></tr>
+              <tr><th scope="row">Firing order</th><td>1-5-3-7-4-8-2-6, even 90° intervals</td><td><i class="tag t-cad">CAD</i></td></tr>
+              <tr><th scope="row">Compression ratio</th><td>≈ 14.1 : 1</td><td><i class="tag t-calc">Calc</i></td></tr>
+              <tr><th scope="row">Design speed</th><td>10,500 rpm · mean piston speed 25.2 m/s</td><td><i class="tag t-target">Target</i></td></tr>
+              <tr><th scope="row">Output</th><td>≈ 432 kW at 10,500 rpm · ≈ 424 Nm at 7,500–9,500 rpm</td><td><i class="tag t-est">Estimate</i></td></tr>
+              <tr><th scope="row">Valve lift</th><td>11 mm, 300° duration, bucket tappets</td><td><i class="tag t-cad">CAD</i></td></tr>
+              <tr><th scope="row">Envelope (W × H × L)</th><td>867 × 552 × 919 mm, headers included</td><td><i class="tag t-cad">CAD</i></td></tr>
+              <tr><th scope="row">Mass, dry</th><td>161.8 kg with headers, starter, mounts and oil lines; no fluids, wiring or clutch</td><td><i class="tag t-cad">CAD</i></td></tr>
+            </tbody>
+          </table>
+          <p class="note">Output is estimated from assumed volumetric efficiency (1.10 at peak torque, 1.02 at maximum speed), an air-fuel ratio of 12.8 and 275&nbsp;g/kWh fuel consumption. It is not a simulation or test result.</p>
+        </div>
+      </details>
+
+      <details class="more" id="materials">
+        <summary>Materials and manufacturing <span>7 parts, as assigned in the model</span></summary>
+        <div class="more-body">
+          <div class="table-scroll">
+            <table class="data-table mat-table">
+              <caption class="sr-only">Main materials and manufacturing notes</caption>
+              <thead><tr><th scope="col">Part</th><th scope="col">Material</th><th scope="col">Consideration</th></tr></thead>
+              <tbody>
+                <tr><th scope="row">Crankshaft</th><td>AISI 4340 steel</td><td>Main journals Ø64 h6, Ra&nbsp;0.2 <i class="tag t-prop">Proposed</i></td></tr>
+                <tr><th scope="row">Connecting rod</th><td>Ti-6Al-4V, STA</td><td>Rod and cap machined together as a matched pair</td></tr>
+                <tr><th scope="row">Rod bolts, wrist pin</th><td>H11-class tool steel</td><td>Changed from 4340 after the hand calculation; yield of about 1,500&nbsp;MPa is assumed</td></tr>
+                <tr><th scope="row">Piston</th><td>2618 aluminium alloy</td><td>Skirt clearance depends on thermal expansion and would be set by test</td></tr>
+                <tr><th scope="row">Cylinder block</th><td>356.0-T6 cast aluminium, wet liners</td><td>Main bores line-bored with the bedplate fitted</td></tr>
+                <tr><th scope="row">Exhaust headers</th><td>Inconel 625, Ø45 × 1.0&nbsp;mm</td><td>Routes solved for equal length; V-band joints</td></tr>
+                <tr><th scope="row">Engine mounts</th><td>4130 steel</td><td>Bolted to the bedplate, close to the centre of mass</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <p class="note">The hand calculation calls for race tri-metal rod bearings (69&nbsp;MPa) and a coated wrist pin (136&nbsp;MPa small-end pressure). Not yet specified: heat treatment, surface treatment, threads and bearing oil clearances.</p>
+        </div>
+      </details>
+    </div>
+  </div>
+</section>
+
+<!-- 04 VERIFICATION -->
+<section class="section section-dark" id="verification" aria-labelledby="ver-title">
+  <div class="wrap">
+    <p class="kicker"><span>04</span>Verification</p>
+    <h2 id="ver-title" class="h-wide">What was checked, and what the checks changed.</h2>
+
+    <div class="panel" id="sweep">
+      <div class="panel-head">
+        <div>
+          <h3>720° cycle sweep <i class="tag t-cad">CAD</i></h3>
+          <p class="sub">144 positions in 5° steps, with interference detection at every one.</p>
+        </div>
+        <div class="seg" role="group" aria-label="Cylinder shown in the chart">
+          <span class="seg-label">Cylinder</span>
+          <button type="button" aria-pressed="true" data-cyl="1">1</button><button type="button" aria-pressed="false" data-cyl="2">2</button><button type="button" aria-pressed="false" data-cyl="3">3</button><button type="button" aria-pressed="false" data-cyl="4">4</button><button type="button" aria-pressed="false" data-cyl="5">5</button><button type="button" aria-pressed="false" data-cyl="6">6</button><button type="button" aria-pressed="false" data-cyl="7">7</button><button type="button" aria-pressed="false" data-cyl="8">8</button>
+        </div>
+      </div>
+      <figure class="chart" id="lift-chart" data-palette="#338ced,#e76624">
+        <div class="chart-legend" aria-hidden="true"><span class="key key-in"></span>Intake valves<span class="key key-ex"></span>Exhaust valves</div>
+        <svg class="chart-svg" role="img" aria-labelledby="chart-title chart-desc"><title id="chart-title">Valve lift against crank angle</title><desc id="chart-desc">Measured intake and exhaust valve lift for the selected cylinder over the 720 degree cycle. Both reach 11.00 mm, with lobe centres 110 degrees either side of overlap top dead centre.</desc></svg>
+        <div class="chart-tip" role="status" aria-live="polite"></div>
+        <figcaption>Valve lift measured on the assembly every 5°, showing each cylinder's cam timing and valve overlap. <a href="docs/data/valve_lift.csv">Download the data (CSV)</a></figcaption>
+      </figure>
+      <ul class="results">
+        <li><strong>Firing order 1-5-3-7-4-8-2-6</strong> at 90.0° intervals, as designed.</li>
+        <li><strong>No interference</strong> at any position, apart from designed contacts: gasket crush, press fits, belt wrap, cam on tappet.</li>
+        <li><strong>Piston-to-valve: 1.50&nbsp;mm intake, 1.55&nbsp;mm exhaust</strong> at overlap TDC, confirmed by a 1° fine sweep.</li>
+      </ul>
+    </div>
+
+    <div class="verify-grid">
+      <div class="panel" id="iterations">
+        <h3>What the checks changed</h3>
+        <ol class="revs" aria-label="Revisions">
+          <li><b>R1</b>Core engine and motion equations</li>
+          <li><b>R2</b>Refinement and fixes</li>
+          <li><b>R3</b>Full sweep, drawings and BOM</li>
+        </ol>
+        <ul class="fixes">
+          <li><span class="fx-from">Piston-to-valve clearance only 1.27&nbsp;mm</span><span class="fx-to">Valve reliefs 0.5&nbsp;mm deeper: minimum now 1.50&nbsp;mm</span></li>
+          <li><span class="fx-from">Normalised 4340 rod bolts: the joint would open under load</span><span class="fx-to">H11-class tool steel: preload ratio 0.8 → 1.8, wrist-pin yield factor 1.1 → 2.4</span></li>
+          <li><span class="fx-from">Clearance sampled at only nine crank angles in R2</span><span class="fx-to">Full 144-position sweep in R3, plus a 1° fine sweep at TDC</span></li>
+          <li><span class="fx-from">Exhaust flanges cut into the head casting</span><span class="fx-to">Spot-faces added</span></li>
+        </ul>
+      </div>
+
+      <div class="panel panel-quiet" id="limits">
+        <h3>Limits, stated plainly</h3>
+        <ul class="limits">
+          <li><strong>Not built or tested.</strong> Nothing here is a physical measurement.</li>
+          <li><strong>Not a manufacturing release.</strong> Fits, GD&amp;T and finishes are <i class="tag t-prop">Proposed</i>; stack-ups, bearing clearances, threads, heat treatment and inspection are open.</li>
+          <li><strong>Main open risk:</strong> 1.50 / 1.55&nbsp;mm valve clearance is below the 2.0 / 2.5&nbsp;mm often quoted for metal valve springs. It relies on pneumatic return and needs a prototype check.</li>
+          <li><strong>Stresses are hand calculations.</strong> Not analysed: fatigue, valvetrain dynamics, thermal growth, combustion, gas flow, torsional vibration.</li>
+          <li><strong>Not modelled:</strong> head coolant passages, head and crank oil drillings, the air-spring circuit, threads, pin retention. Rings are simplified.</li>
+        </ul>
+      </div>
+    </div>
+
+    <details class="more">
+      <summary>Hand calculations and model integrity <span>loads, stresses and file checks</span></summary>
+      <div class="more-body two-col">
+        <div>
+          <h4>Hand calculations <i class="tag t-calc">Calc</i></h4>
+          <p class="sub">From part masses measured in SOLIDWORKS and an assumed 110&nbsp;bar peak cylinder pressure.</p>
+          <table class="data-table compact">
+            <caption class="sr-only">Analytic loads and stresses</caption>
+            <tbody>
+              <tr><th scope="row">Reciprocating mass per cylinder</th><td>632 g</td></tr>
+              <tr><th scope="row">Inertia load, 10,500 rpm</th><td>34.8 kN</td></tr>
+              <tr><th scope="row">Net rod compression, 7,500 rpm</th><td>58.6 kN</td></tr>
+              <tr><th scope="row">Rod shank stress, compression</th><td>246 MPa</td></tr>
+              <tr><th scope="row">Rod bolts, 2 × M8, preload / load</th><td>1.8</td></tr>
+              <tr><th scope="row">Wrist pin, yield factor</th><td>2.4</td></tr>
+              <tr><th scope="row">Head bolt clamp / gas load</th><td>2.2</td></tr>
+              <tr><th scope="row">Rod bearing pressure</th><td>69 MPa</td></tr>
+              <tr><th scope="row">Peak valve acceleration</th><td>976 g</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <div>
+          <h4>Model and data integrity <i class="tag t-cad">CAD</i></h4>
+          <p class="sub">Checked through the SOLIDWORKS API on the delivered files, after a restart.</p>
+          <ul class="integrity">
+            <li><b>0</b><span>mismatches between the BOM and an independent count of all 480 installed parts</span></li>
+            <li><b>569</b><span>components reopened with every reference inside the package</span></li>
+            <li><b>0 / 971</b><span>dangling annotations across the eight drawings</span></li>
+            <li><b>161.83 kg</b><span>mass from SOLIDWORKS mass properties, matching the title block</span></li>
+          </ul>
+        </div>
+      </div>
+    </details>
+  </div>
+</section>
+
+<!-- 05 DRAWINGS -->
+<section class="section" id="drawings" aria-labelledby="dwg-title">
+  <div class="wrap">
+    <p class="kicker"><span>05</span>Drawings and BOM</p>
+    <div class="split split-tight">
+      <h2 id="dwg-title">Thirteen native SOLIDWORKS drawing sheets.</h2>
+      <div class="prose-sm">
+        <p>Part drawings, a general arrangement, sections, a ballooned exploded view and two BOM sheets, all associative to the model.</p>
+        <p class="dl-row"><a class="btn btn-ghost btn-sm" href="docs/drawings/TALON_4.0_V8_Drawings.pdf">Full package <span class="muted">PDF · 2.4 MB</span></a></p>
+      </div>
+    </div>
+
+    <ul class="sheets" id="sheets" data-gallery="drawings">
+      <li class="sheet sheet-lead"><a href="assets/img/drawings/01-general-arrangement.jpg" data-pdf="docs/drawings/TAL-V8-100_Engine.pdf" data-caption="TAL-V8-100 · Sheet 1 of 5 · General arrangement · 1:8"><img src="assets/img/drawings/01-general-arrangement-thumb.jpg" width="900" height="636" loading="lazy" decoding="async" alt="Drawing TAL-V8-100 sheet 1: general arrangement of the engine"><span class="sheet-cap"><b>TAL-V8-100</b> General arrangement</span></a></li>
+      <li class="sheet"><a href="assets/img/drawings/02-sectional-views.jpg" data-pdf="docs/drawings/TAL-V8-100_Engine.pdf" data-caption="TAL-V8-100 · Sheet 2 of 5 · Sectional views A-A, B-B and detail C · 1:7"><img src="assets/img/drawings/02-sectional-views-thumb.jpg" width="900" height="636" loading="lazy" decoding="async" alt="Drawing TAL-V8-100 sheet 2: sectional views"><span class="sheet-cap"><b>100 · 2/5</b> Sectional views</span></a></li>
+      <li class="sheet"><a href="assets/img/drawings/03-exploded-assembly.jpg" data-pdf="docs/drawings/TAL-V8-100_Engine.pdf" data-caption="TAL-V8-100 · Sheet 3 of 5 · Exploded assembly, balloons 1–21 and top-level BOM · 1:10"><img src="assets/img/drawings/03-exploded-assembly-thumb.jpg" width="900" height="636" loading="lazy" decoding="async" alt="Drawing TAL-V8-100 sheet 3: exploded assembly with balloons and bill of materials"><span class="sheet-cap"><b>100 · 3/5</b> Exploded assembly</span></a></li>
+      <li class="sheet sheet-extra"><a href="assets/img/drawings/04-bom-1.jpg" data-pdf="docs/drawings/TAL-V8-100_Engine.pdf" data-caption="TAL-V8-100 · Sheet 4 of 5 · Bill of materials, items 1–46"><img src="assets/img/drawings/04-bom-1-thumb.jpg" width="900" height="636" loading="lazy" decoding="async" alt="Drawing TAL-V8-100 sheet 4: bill of materials, items 1 to 46"><span class="sheet-cap"><b>100 · 4/5</b> Bill of materials 1</span></a></li>
+      <li class="sheet sheet-extra"><a href="assets/img/drawings/05-bom-2.jpg" data-pdf="docs/drawings/TAL-V8-100_Engine.pdf" data-caption="TAL-V8-100 · Sheet 5 of 5 · Bill of materials, items 47–91"><img src="assets/img/drawings/05-bom-2-thumb.jpg" width="900" height="636" loading="lazy" decoding="async" alt="Drawing TAL-V8-100 sheet 5: bill of materials, items 47 to 91"><span class="sheet-cap"><b>100 · 5/5</b> Bill of materials 2</span></a></li>
+      <li class="sheet sheet-extra"><a href="assets/img/drawings/06-piston-assembly.jpg" data-pdf="docs/drawings/TAL-V8-200_Piston_Rod.pdf" data-caption="TAL-V8-200 · Sheet 1 of 2 · Piston assembly · 1:1"><img src="assets/img/drawings/06-piston-assembly-thumb.jpg" width="900" height="636" loading="lazy" decoding="async" alt="Drawing TAL-V8-200 sheet 1: piston assembly"><span class="sheet-cap"><b>TAL-V8-200</b> Piston assembly</span></a></li>
+      <li class="sheet sheet-extra"><a href="assets/img/drawings/07-rod-assembly.jpg" data-pdf="docs/drawings/TAL-V8-200_Piston_Rod.pdf" data-caption="TAL-V8-200 · Sheet 2 of 2 · Connecting rod assembly · 1:1"><img src="assets/img/drawings/07-rod-assembly-thumb.jpg" width="900" height="636" loading="lazy" decoding="async" alt="Drawing TAL-V8-200 sheet 2: connecting rod assembly"><span class="sheet-cap"><b>200 · 2/2</b> Rod assembly</span></a></li>
+      <li class="sheet"><a href="assets/img/drawings/08-crankshaft.jpg" data-pdf="docs/drawings/TAL-V8-301_Crankshaft.pdf" data-caption="TAL-V8-301 · Crankshaft · 1:2"><img src="assets/img/drawings/08-crankshaft-thumb.jpg" width="900" height="636" loading="lazy" decoding="async" alt="Drawing TAL-V8-301: crankshaft"><span class="sheet-cap"><b>TAL-V8-301</b> Crankshaft</span></a></li>
+      <li class="sheet"><a href="assets/img/drawings/09-connecting-rod.jpg" data-pdf="docs/drawings/TAL-V8-302_Conrod.pdf" data-caption="TAL-V8-302 · Connecting rod · 1:1"><img src="assets/img/drawings/09-connecting-rod-thumb.jpg" width="900" height="636" loading="lazy" decoding="async" alt="Drawing TAL-V8-302: connecting rod"><span class="sheet-cap"><b>TAL-V8-302</b> Connecting rod</span></a></li>
+      <li class="sheet sheet-extra"><a href="assets/img/drawings/10-piston.jpg" data-pdf="docs/drawings/TAL-V8-303_Piston.pdf" data-caption="TAL-V8-303 · Piston · 1:1, ring-groove detail 4:1"><img src="assets/img/drawings/10-piston-thumb.jpg" width="900" height="636" loading="lazy" decoding="async" alt="Drawing TAL-V8-303: piston"><span class="sheet-cap"><b>TAL-V8-303</b> Piston</span></a></li>
+      <li class="sheet sheet-extra"><a href="assets/img/drawings/11-wrist-pin.jpg" data-pdf="docs/drawings/TAL-V8-304_Wrist_Pin.pdf" data-caption="TAL-V8-304 · Wrist pin · 2:1"><img src="assets/img/drawings/11-wrist-pin-thumb.jpg" width="900" height="636" loading="lazy" decoding="async" alt="Drawing TAL-V8-304: wrist pin"><span class="sheet-cap"><b>TAL-V8-304</b> Wrist pin</span></a></li>
+      <li class="sheet sheet-extra"><a href="assets/img/drawings/12-camshaft.jpg" data-pdf="docs/drawings/TAL-V8-305_Camshaft.pdf" data-caption="TAL-V8-305 · Camshaft · 1:2, sections 2:1"><img src="assets/img/drawings/12-camshaft-thumb.jpg" width="900" height="636" loading="lazy" decoding="async" alt="Drawing TAL-V8-305: camshaft"><span class="sheet-cap"><b>TAL-V8-305</b> Camshaft</span></a></li>
+      <li class="sheet sheet-extra"><a href="assets/img/drawings/13-cylinder-block.jpg" data-pdf="docs/drawings/TAL-V8-306_Block.pdf" data-caption="TAL-V8-306 · Cylinder block · 1:4"><img src="assets/img/drawings/13-cylinder-block-thumb.jpg" width="900" height="636" loading="lazy" decoding="async" alt="Drawing TAL-V8-306: cylinder block"><span class="sheet-cap"><b>TAL-V8-306</b> Cylinder block</span></a></li>
+    </ul>
+    <div class="sheets-foot">
+      <button class="btn btn-ghost btn-sm sheets-toggle" type="button" aria-controls="sheets" aria-expanded="false" hidden>Show all 13 sheets</button>
+      <p class="note">Made with a SOLIDWORKS Student Edition licence, so each sheet carries the educational watermark. Select a sheet to inspect it at full size.</p>
+    </div>
+
+    <div class="panel bom" id="bom">
+      <div class="bom-intro">
+        <h3>Bill of materials <i class="tag t-cad">CAD</i></h3>
+        <p class="sub">Linked to the assembly and checked against an independent count of the resolved model.</p>
+        <dl class="bom-figs">
+          <div><dt>Unique parts</dt><dd>91</dd></div>
+          <div><dt>Installed</dt><dd>480</dd></div>
+          <div><dt>Assemblies</dt><dd>23</dd></div>
+          <div><dt>Mismatches</dt><dd>0</dd></div>
+        </dl>
+      </div>
+      <p class="downloads"><a href="docs/bom/TAL-V8-100_BOM_PartsOnly.csv">Parts list, 91 rows <span class="muted">CSV</span></a><a href="docs/bom/TAL-V8-100_BOM_TopLevel.csv">Top-level BOM, 21 items <span class="muted">CSV</span></a><a href="docs/bom/TAL-V8-200_BOM_PistonAssy.csv">Piston assembly <span class="muted">CSV</span></a><a href="docs/bom/TAL-V8-200_BOM_RodAssy.csv">Connecting-rod assembly <span class="muted">CSV</span></a></p>
+    </div>
+
+    <details class="more">
+      <summary>How the parts are toleranced <span>proposed ISO fits and GD&amp;T</span></summary>
+      <div class="more-body">
+        <p class="sub">General tolerances to ISO 2768-mK; GD&amp;T to ISO 1101 with datums per ISO 5459. Rotating parts are toleranced to their bearing axes, the features they actually turn on.</p>
+        <div class="table-scroll">
+          <table class="data-table gdt-table">
+            <caption class="sr-only">Examples of the proposed fits and geometric tolerances</caption>
+            <thead><tr><th scope="col">Feature</th><th scope="col">Proposed control <i class="tag t-prop">Proposed</i></th><th scope="col">Why</th></tr></thead>
+            <tbody>
+              <tr><th scope="row">Crank main journals Ø64</th><td>h6, cylindricity 0.004, Ra&nbsp;0.2</td><td>Uniform oil film at 10,500&nbsp;rpm</td></tr>
+              <tr><th scope="row">Crankpins Ø50</th><td>Position Ø0.03, parallelism Ø0.01 to A-B</td><td>Sets stroke and rod alignment</td></tr>
+              <tr><th scope="row">Rod big-end bore Ø54</th><td>H6, cylindricity 0.005</td><td>Bearing-shell crush and roundness</td></tr>
+              <tr><th scope="row">Wrist pin Ø20 in H6 bores</th><td>g5: 0.007–0.029&nbsp;mm clearance</td><td>Free-running floating pin</td></tr>
+              <tr><th scope="row">Block deck face</th><td>Flatness 0.05, Ra&nbsp;1.6</td><td>Head-gasket sealing face</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p class="note">Nominal sizes are driven dimensions from the model. The fits and GD&amp;T show how each functional feature would be controlled; no tolerance stack-up, process-capability study, manufacturing trial or test has validated them.</p>
+      </div>
+    </details>
+  </div>
+</section>
+
+<!-- 06 ABOUT -->
+<section class="section section-dark" id="about" aria-labelledby="about-title">
+  <div class="wrap">
+    <p class="kicker"><span>06</span>About</p>
+    <div class="about-head">
+      <h2 id="about-title">Mohamed Saffiddine</h2>
+      <p class="about-role">Mechanical Engineering Technology</p>
+    </div>
+
+    <div class="about-grid">
+      <div class="about-main">
+        <p class="about-intro">I'm a Mechanical Engineering Technology student focused on mechanical design. TALON&nbsp;4.0 is my case study in leading an engineering project: defining what to build, deciding what counts as evidence, and checking the results before accepting them.</p>
+
+        <h3>How it was made</h3>
+        <p>I set the brief (an original, realistic racing V8 in native, editable SOLIDWORKS files), wrote the requirements for each phase and made the priority calls, such as dropping a fourth animation to finish the drawings and verification first.</p>
+        <p>TALON&nbsp;4.0 was built jointly by me and Claude, Anthropic's AI model. I directed and reviewed the work; Claude chose the specifications, ran the calculations and produced the models, drawings, renders and checks through the SOLIDWORKS API. Every value on this page comes from the model, a calculation on it or a stated assumption, and is labelled by source.</p>
+
+        <h3>Lessons from the project</h3>
+        <ul class="lessons">
+          <li><strong>Sampling is not coverage.</strong> Nine sampled crank angles left the angles between them unchecked; the full 144-position sweep closed the gap.</li>
+          <li><strong>Hand calculations catch what CAD cannot.</strong> Nothing in the model flagged the 4340 rod bolts; the preload calculation showed the joint would open.</li>
+          <li><strong>Label the evidence.</strong> Separating CAD values, calculations, estimates, targets and proposals made the limits of the work clear.</li>
+        </ul>
+      </div>
+
+      <aside class="about-side">
+        <div class="side-block side-contact">
+          <h3>Contact</h3>
+          <p><a href="mailto:moncefsaffiddine5@gmail.com">moncefsaffiddine5@gmail.com</a></p>
+        </div>
+        <div class="side-block">
+          <h3>What I did</h3>
+          <ul class="skill-list">
+            <li>Engineering requirements for each phase</li>
+            <li>Evidence standard and acceptance review</li>
+            <li>Scope and priority decisions across three revisions</li>
+          </ul>
+        </div>
+        <div class="side-block">
+          <h3>Methods in the project</h3>
+          <ul class="skill-list">
+            <li>Parametric parts and sub-assemblies</li>
+            <li>Equation-driven motion (87 equations)</li>
+            <li>Interference and clearance sweeps</li>
+            <li>Hand calculations of loads and stresses</li>
+            <li>Drawings with proposed ISO GD&amp;T, BOM</li>
+          </ul>
+        </div>
+        <div class="side-block">
+          <h3>Tools</h3>
+          <p class="tools">SOLIDWORKS · SOLIDWORKS API · Python</p>
+        </div>
+        <div class="side-block">
+          <h3>Links</h3>
+          <p class="side-links"><a href="https://github.com/mohamedsaffiddine0/talon-v8" rel="noopener">Project repository on GitHub</a><a href="docs/drawings/TALON_4.0_V8_Drawings.pdf">Drawing package (PDF)</a></p>
+          <p class="note">The native CAD files are not published.</p>
+        </div>
+      </aside>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap footer-inner">
+    <div>
+      <p class="footer-mark">TALON&nbsp;4.0</p>
+      <p class="muted">Project led by Mohamed Saffiddine</p>
+    </div>
+    <nav class="footer-links" aria-label="Project links">
+      <a href="mailto:moncefsaffiddine5@gmail.com">Email</a>
+      <a href="https://github.com/mohamedsaffiddine0/talon-v8" rel="noopener">Source on GitHub</a>
+      <a href="docs/drawings/TALON_4.0_V8_Drawings.pdf">Drawing package (PDF)</a>
+      <a href="docs/bom/TAL-V8-100_BOM_PartsOnly.csv">Bill of materials (CSV)</a>
+      <a href="#top">Back to top</a>
+    </nav>
+  </div>
+  <div class="wrap"><p class="copyright">© 2026 Mohamed Saffiddine. All rights reserved.</p></div>
+</footer>
+
+<dialog class="lightbox" id="lightbox" aria-label="Image viewer">
+  <div class="lb-bar">
+    <p class="lb-caption" id="lb-caption"></p>
+    <div class="lb-actions">
+      <a class="lb-link" id="lb-pdf" href="#" hidden>Open PDF</a>
+      <a class="lb-link" id="lb-full" href="#">Full size</a>
+      <button type="button" class="lb-btn" id="lb-close" aria-label="Close">✕</button>
+    </div>
+  </div>
+  <div class="lb-stage">
+    <button type="button" class="lb-nav lb-prev" id="lb-prev" aria-label="Previous image">‹</button>
+    <img id="lb-img" alt="">
+    <button type="button" class="lb-nav lb-next" id="lb-next" aria-label="Next image">›</button>
+  </div>
+</dialog>
+
+<script src="assets/js/valve-lift-data.js" defer></script>
+<script src="assets/js/main.js" defer></script>
+</body>
+</html>
