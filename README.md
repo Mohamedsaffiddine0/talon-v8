@@ -42,9 +42,9 @@ A digital design study. The engine has **not been built or physically tested**, 
 
 ## How it was made
 
-TALON 4.0 was built jointly by Mohamed Saffiddine and Claude (Anthropic's AI model).
+TALON 4.0 is an AI-assisted engineering and CAD automation case study, built jointly by Mohamed Saffiddine and Claude (Anthropic's AI model).
 
-Mohamed Saffiddine led the project: writing the brief and the requirements for each phase, setting the evidence standard, making the scope and priority decisions, and reviewing each revision before accepting it.
+Mohamed Saffiddine led the project: writing the brief and the requirements for each phase, setting the evidence standard, making the scope and priority decisions, reviewing the models and drawing sheets (dimensions, fits and GD&T callouts) in SOLIDWORKS, and reviewing each revision before accepting it.
 
 Claude carried out the engineering work through the SOLIDWORKS API: specifications, calculations, parametric models, assembly equations, drawings, renders and verification. Every figure on the site comes from the model, a calculation on it, or a stated assumption. External references: ISO 286, ISO 1101, ISO 2768 and ISO 5459 for the proposed tolerancing.
 
